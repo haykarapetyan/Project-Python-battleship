@@ -1,0 +1,1 @@
+This folder contains any runtime logs or output files. Game state CSV is stored in data/game_state.csv.
